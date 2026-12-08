@@ -82,7 +82,7 @@ export default function Taskbar() {
         { label: 'KYC/AML Dashboard', action: () => window.location.assign('/compliance') },
         { label: 'Risk Assessment', action: () => window.location.assign('/compliance') },
         { divider: true },
-        { label: 'Regulatory Reports', action: () => window.location.assign('/compliance') },
+        { label: 'Reports', action: () => window.location.assign('/compliance') },
         { label: 'Flagged Users', action: () => window.location.assign('/compliance') }
       ]
     },

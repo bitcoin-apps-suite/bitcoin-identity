@@ -7,7 +7,7 @@ import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amen
 const MarketingPage: React.FC = () => {
   return (
     <div className="marketing-page">
-      <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
+      <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading, "bitcoin-identity isn't regulated by any EU or UK regulator and isn't a securities platform.", "Menu labels that described regulatory reporting, investors or investment have been rewritten or struck through."]} />
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-background">
@@ -27,7 +27,7 @@ const MarketingPage: React.FC = () => {
           
           <p className="hero-subtitle">
             <del>The world&apos;s first regulated platform for tokenizing celebrity identities and personal brands. 
-            Issue shares in your identity, receive revenue distributions, and trade on the Identity Exchange.</del> <AmendmentMark n={1} /> <AmendmentMark n={2} /> <AmendmentMark n={3} />
+            Issue shares in your identity, receive revenue distributions, and trade on the Identity Exchange.</del> <AmendmentMark n={1} /> <AmendmentMark n={2} /> <AmendmentMark n={3} /> <AmendmentMark n={4} />
           </p>
           
           <div className="hero-buttons">
@@ -48,7 +48,7 @@ const MarketingPage: React.FC = () => {
           <div className="hero-stats">
             <div className="stat">
               <div className="stat-number"><del>EU</del></div>
-              <div className="stat-label"><del>Compliant</del> <AmendmentMark n={2} /></div>
+              <div className="stat-label"><del>Compliant</del> <AmendmentMark n={2} /> <AmendmentMark n={4} /></div>
             </div>
             <div className="stat">
               <div className="stat-number">KYC</div>
@@ -68,10 +68,10 @@ const MarketingPage: React.FC = () => {
         <div className="section-container">
           <div className="section-header">
             <h2 className="section-title">
-              <del>REGULATED IDENTITY SECURITIZATION</del> <AmendmentMark n={2} />
+              <del>REGULATED IDENTITY SECURITIZATION</del> <AmendmentMark n={2} /> <AmendmentMark n={4} />
             </h2>
             <p className="section-subtitle">
-              <del>EU-compliant platform for tokenizing personal brands and celebrity identities with real revenue distributions.</del> <AmendmentMark n={1} /> <AmendmentMark n={2} />
+              <del>EU-compliant platform for tokenizing personal brands and celebrity identities with real revenue distributions.</del> <AmendmentMark n={1} /> <AmendmentMark n={2} /> <AmendmentMark n={4} />
             </p>
           </div>
           
@@ -119,10 +119,10 @@ const MarketingPage: React.FC = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v6a2 2 0 002 2h2m5-9h2a2 2 0 012 2v6a2 2 0 01-2 2h-2m-5-9V4a2 2 0 012-2h2a2 2 0 012 2v1M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 00-2 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
                 </svg>
               </div>
-              <h3 className="feature-title">EU COMPLIANCE</h3>
+              <h3 className="feature-title"><del>EU COMPLIANCE</del> <AmendmentMark n={4} /></h3>
               <p className="feature-description">
                 <del>Fully regulated under EU securities law. Contracts are dissolvable, 
-                transparent, and meet all regulatory requirements.</del> <AmendmentMark n={2} />
+                transparent, and meet all regulatory requirements.</del> <AmendmentMark n={2} /> <AmendmentMark n={4} />
               </p>
             </div>
             
@@ -135,7 +135,7 @@ const MarketingPage: React.FC = () => {
               <h3 className="feature-title">IDENTITY EXCHANGE</h3>
               <p className="feature-description">
                 <del>Trade celebrity identity tokens on a regulated exchange. 
-                Buy shares in personalities you believe will generate future revenue.</del> <AmendmentMark n={2} /> <AmendmentMark n={3} />
+                Buy shares in personalities you believe will generate future revenue.</del> <AmendmentMark n={2} /> <AmendmentMark n={3} /> <AmendmentMark n={4} />
               </p>
             </div>
             
@@ -197,8 +197,8 @@ const MarketingPage: React.FC = () => {
               <div className="testimonial-author">
                 <div className="author-avatar investor">📈</div>
                 <div className="author-info">
-                  <div className="author-name">Identity Investors</div>
-                  <div className="author-title">Fans, Traders, Investment Funds</div>
+                  <div className="author-name"><del>Identity Investors</del> <AmendmentMark n={2} /></div>
+                  <div className="author-title"><del>Fans, Traders, Investment Funds</del> <AmendmentMark n={2} /></div>
                 </div>
               </div>
             </div>
@@ -232,7 +232,7 @@ const MarketingPage: React.FC = () => {
             
             <div className="step-card">
               <div className="step-number">3</div>
-              <h3 className="step-title">SHARE ISSUANCE</h3>
+              <h3 className="step-title"><del>SHARE ISSUANCE</del> <AmendmentMark n={2} /></h3>
               <p className="step-description">
                 <del>Issue shares to the public via the Identity Exchange. 
                 Fans and investors can purchase stakes in the celebrity&apos;s future earnings.</del> <AmendmentMark n={2} />
@@ -276,7 +276,7 @@ const MarketingPage: React.FC = () => {
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
               </svg>
-              <span><del>EU Regulated</del> <AmendmentMark n={2} /></span>
+              <span><del>EU Regulated</del> <AmendmentMark n={2} /> <AmendmentMark n={4} /></span>
             </div>
             <div className="cta-feature">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -306,7 +306,7 @@ const MarketingPage: React.FC = () => {
               </span>
             </div>
             <p className="footer-tagline">
-              <del>Regulated • Verified • Profitable</del> <AmendmentMark n={2} />
+              <del>Regulated • Verified • Profitable</del> <AmendmentMark n={2} /> <AmendmentMark n={4} />
             </p>
           </div>
           
@@ -315,24 +315,24 @@ const MarketingPage: React.FC = () => {
               <h4>Platform</h4>
               <a href="#exchange">Identity Exchange</a>
               <a href="#verification">KYC Verification</a>
-              <a href="#compliance">EU Compliance</a>
+              <a href="#compliance"><del>EU Compliance</del></a> <AmendmentMark n={4} />
               <a href="#divvy">Divvy Integration</a>
             </div>
             
             <div className="link-group">
               <h4>For Celebrities</h4>
               <a href="#tokenize">Tokenize Identity</a>
-              <a href="#revenue">Revenue Streams</a>
+              <a href="#revenue"><del>Revenue Streams</del></a> <AmendmentMark n={1} />
               <a href="#privacy">Privacy Options</a>
               <a href="#support">Celebrity Support</a>
             </div>
             
             <div className="link-group">
-              <h4>For Investors</h4>
+              <h4><del>For Investors</del> <AmendmentMark n={5} /></h4>
               <a href="#browse">Browse Identities</a>
-              <a href="#portfolio">Portfolio Tracking</a>
+              <a href="#portfolio"><del>Portfolio Tracking</del></a> <AmendmentMark n={5} />
               <a href="#analytics">Market Analytics</a>
-              <a href="#education">Investment Guide</a>
+              <a href="#education"><del>Investment Guide</del></a> <AmendmentMark n={5} />
             </div>
             
             <div className="link-group">
@@ -347,7 +347,7 @@ const MarketingPage: React.FC = () => {
         
         <div className="footer-bottom">
           <div className="footer-copyright">
-            © 2025 The Bitcoin Corporation LTD (16735102). <del>Regulated identity securities platform.</del> <AmendmentMark n={2} />
+            © 2025 The Bitcoin Corporation LTD (16735102). <del>Regulated identity securities platform.</del> <AmendmentMark n={2} /> <AmendmentMark n={4} />
           </div>
           <div className="footer-social">
             <a href="#" className="social-link">
