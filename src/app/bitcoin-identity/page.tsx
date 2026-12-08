@@ -2,10 +2,12 @@
 
 import React from 'react';
 import './marketing.css';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 const MarketingPage: React.FC = () => {
   return (
     <div className="marketing-page">
+      <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-background">
@@ -24,8 +26,8 @@ const MarketingPage: React.FC = () => {
           </h1>
           
           <p className="hero-subtitle">
-            The world&apos;s first regulated platform for tokenizing celebrity identities and personal brands. 
-            Issue shares in your identity, receive revenue distributions, and trade on the Identity Exchange.
+            <del>The world&apos;s first regulated platform for tokenizing celebrity identities and personal brands. 
+            Issue shares in your identity, receive revenue distributions, and trade on the Identity Exchange.</del> <AmendmentMark n={1} /> <AmendmentMark n={2} /> <AmendmentMark n={3} />
           </p>
           
           <div className="hero-buttons">
@@ -45,16 +47,16 @@ const MarketingPage: React.FC = () => {
           
           <div className="hero-stats">
             <div className="stat">
-              <div className="stat-number">EU</div>
-              <div className="stat-label">Compliant</div>
+              <div className="stat-number"><del>EU</del></div>
+              <div className="stat-label"><del>Compliant</del> <AmendmentMark n={2} /></div>
             </div>
             <div className="stat">
               <div className="stat-number">KYC</div>
               <div className="stat-label">Verified</div>
             </div>
             <div className="stat">
-              <div className="stat-number">Real-time</div>
-              <div className="stat-label">Payouts</div>
+              <div className="stat-number"><del>Real-time</del></div>
+              <div className="stat-label"><del>Payouts</del> <AmendmentMark n={1} /></div>
             </div>
           </div>
         </div>
@@ -66,10 +68,10 @@ const MarketingPage: React.FC = () => {
         <div className="section-container">
           <div className="section-header">
             <h2 className="section-title">
-              REGULATED IDENTITY SECURITIZATION
+              <del>REGULATED IDENTITY SECURITIZATION</del> <AmendmentMark n={2} />
             </h2>
             <p className="section-subtitle">
-              EU-compliant platform for tokenizing personal brands and celebrity identities with real revenue distributions.
+              <del>EU-compliant platform for tokenizing personal brands and celebrity identities with real revenue distributions.</del> <AmendmentMark n={1} /> <AmendmentMark n={2} />
             </p>
           </div>
           
@@ -81,7 +83,7 @@ const MarketingPage: React.FC = () => {
               <h3 className="feature-title">CELEBRITY TOKENIZATION</h3>
               <p className="feature-description">
                 Famous personalities can tokenize their personal brands. 
-                Issue shares in speaking fees, book deals, appearances, and other revenue streams.
+                <del>Issue shares in speaking fees, book deals, appearances, and other revenue streams.</del> <AmendmentMark n={1} />
               </p>
             </div>
             
@@ -104,10 +106,10 @@ const MarketingPage: React.FC = () => {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
                 </svg>
               </div>
-              <h3 className="feature-title">REVENUE DISTRIBUTION</h3>
+              <h3 className="feature-title"><del>REVENUE DISTRIBUTION</del></h3>
               <p className="feature-description">
-                Automatic distribution of earnings to shareholders via paymail. 
-                Real-time tracking of income and dividend payments.
+                <del>Automatic distribution of earnings to shareholders via paymail. 
+                Real-time tracking of income and dividend payments.</del> <AmendmentMark n={1} />
               </p>
             </div>
             
@@ -119,8 +121,8 @@ const MarketingPage: React.FC = () => {
               </div>
               <h3 className="feature-title">EU COMPLIANCE</h3>
               <p className="feature-description">
-                Fully regulated under EU securities law. Contracts are dissolvable, 
-                transparent, and meet all regulatory requirements.
+                <del>Fully regulated under EU securities law. Contracts are dissolvable, 
+                transparent, and meet all regulatory requirements.</del> <AmendmentMark n={2} />
               </p>
             </div>
             
@@ -132,8 +134,8 @@ const MarketingPage: React.FC = () => {
               </div>
               <h3 className="feature-title">IDENTITY EXCHANGE</h3>
               <p className="feature-description">
-                Trade celebrity identity tokens on a regulated exchange. 
-                Buy shares in personalities you believe will generate future revenue.
+                <del>Trade celebrity identity tokens on a regulated exchange. 
+                Buy shares in personalities you believe will generate future revenue.</del> <AmendmentMark n={2} /> <AmendmentMark n={3} />
               </p>
             </div>
             
@@ -145,8 +147,8 @@ const MarketingPage: React.FC = () => {
               </div>
               <h3 className="feature-title">DIVVY INTEGRATION</h3>
               <p className="feature-description">
-                Seamless integration with Divvy for automated revenue distribution. 
-                Wallet payments to shareholders with full audit trails.
+                <del>Seamless integration with Divvy for automated revenue distribution. 
+                Wallet payments to shareholders with full audit trails.</del> <AmendmentMark n={1} />
               </p>
             </div>
           </div>
@@ -161,8 +163,8 @@ const MarketingPage: React.FC = () => {
           <div className="testimonials-grid">
             <div className="testimonial">
               <div className="testimonial-content">
-                &quot;A celebrity can tokenize their personal brand and let fans invest in their future success. 
-                Speaking fees, book deals, and appearances generate dividends for shareholders.&quot;
+                <del>&quot;A celebrity can tokenize their personal brand and let fans invest in their future success. 
+                Speaking fees, book deals, and appearances generate dividends for shareholders.&quot;</del> <AmendmentMark n={1} /> <AmendmentMark n={2} />
               </div>
               <div className="testimonial-author">
                 <div className="author-avatar celebrity">👑</div>
@@ -175,8 +177,8 @@ const MarketingPage: React.FC = () => {
             
             <div className="testimonial">
               <div className="testimonial-content">
-                &quot;Musicians and content creators can issue shares in specific identities or characters. 
-                Revenue from music sales, streaming, and content automatically flows to token holders.&quot;
+                <del>&quot;Musicians and content creators can issue shares in specific identities or characters. 
+                Revenue from music sales, streaming, and content automatically flows to token holders.&quot;</del> <AmendmentMark n={1} />
               </div>
               <div className="testimonial-author">
                 <div className="author-avatar musician">🎵</div>
@@ -189,8 +191,8 @@ const MarketingPage: React.FC = () => {
             
             <div className="testimonial">
               <div className="testimonial-content">
-                &quot;Investors can buy shares in personalities they believe will become more valuable. 
-                Early investment in rising stars or established celebrities with growth potential.&quot;
+                <del>&quot;Investors can buy shares in personalities they believe will become more valuable. 
+                Early investment in rising stars or established celebrities with growth potential.&quot;</del> <AmendmentMark n={2} />
               </div>
               <div className="testimonial-author">
                 <div className="author-avatar investor">📈</div>
@@ -224,7 +226,7 @@ const MarketingPage: React.FC = () => {
               <h3 className="step-title">TOKEN CREATION</h3>
               <p className="step-description">
                 Create identity token (e.g., $BLAIR, $ZERODICE) and set up revenue stream tracking. 
-                Define shareholding structure and distribution rules.
+                <del>Define shareholding structure and distribution rules.</del> <AmendmentMark n={1} />
               </p>
             </div>
             
@@ -232,17 +234,17 @@ const MarketingPage: React.FC = () => {
               <div className="step-number">3</div>
               <h3 className="step-title">SHARE ISSUANCE</h3>
               <p className="step-description">
-                Issue shares to the public via the Identity Exchange. 
-                Fans and investors can purchase stakes in the celebrity&apos;s future earnings.
+                <del>Issue shares to the public via the Identity Exchange. 
+                Fans and investors can purchase stakes in the celebrity&apos;s future earnings.</del> <AmendmentMark n={2} />
               </p>
             </div>
             
             <div className="step-card">
               <div className="step-number">4</div>
-              <h3 className="step-title">REVENUE DISTRIBUTION</h3>
+              <h3 className="step-title"><del>REVENUE DISTRIBUTION</del></h3>
               <p className="step-description">
-                Earnings flow to celebrity&apos;s paymail, then automatically distributed 
-                to shareholders via Divvy integration.
+                <del>Earnings flow to celebrity&apos;s paymail, then automatically distributed 
+                to shareholders via Divvy integration.</del> <AmendmentMark n={1} />
               </p>
             </div>
           </div>
@@ -257,7 +259,7 @@ const MarketingPage: React.FC = () => {
           </h2>
           <p className="cta-subtitle">
             Join the future of celebrity finance. Whether you&apos;re a public figure looking to monetize your brand 
-            or an investor seeking exposure to personality-driven revenue streams.
+            <del>or an investor seeking exposure to personality-driven revenue streams.</del> <AmendmentMark n={2} />
           </p>
           
           <div className="cta-buttons">
@@ -274,7 +276,7 @@ const MarketingPage: React.FC = () => {
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
               </svg>
-              <span>EU Regulated</span>
+              <span><del>EU Regulated</del> <AmendmentMark n={2} /></span>
             </div>
             <div className="cta-feature">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -286,7 +288,7 @@ const MarketingPage: React.FC = () => {
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
               </svg>
-              <span>Real-time payouts</span>
+              <span><del>Real-time payouts</del> <AmendmentMark n={1} /></span>
             </div>
           </div>
         </div>
@@ -304,7 +306,7 @@ const MarketingPage: React.FC = () => {
               </span>
             </div>
             <p className="footer-tagline">
-              Regulated • Verified • Profitable
+              <del>Regulated • Verified • Profitable</del> <AmendmentMark n={2} />
             </p>
           </div>
           
@@ -345,7 +347,7 @@ const MarketingPage: React.FC = () => {
         
         <div className="footer-bottom">
           <div className="footer-copyright">
-            © 2025 The Bitcoin Corporation LTD (16735102). Regulated identity securities platform.
+            © 2025 The Bitcoin Corporation LTD (16735102). <del>Regulated identity securities platform.</del> <AmendmentMark n={2} />
           </div>
           <div className="footer-social">
             <a href="#" className="social-link">

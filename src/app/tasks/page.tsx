@@ -5,6 +5,7 @@ import { useMaxWidth, useSidebarCollapsed } from '@/lib/hooks/clientState';
 import './TasksPage.css';
 import Footer from '../../components/Footer';
 import { CheckSquare, Clock, DollarSign, Users, GitBranch, Star, Target } from 'lucide-react';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 export default function TasksPage() {
   const devSidebarCollapsed = useSidebarCollapsed();
@@ -118,8 +119,9 @@ export default function TasksPage() {
               Contribute to the future of decentralized identity and earn $BID tokens
             </p>
             <div className="equity-badge">
-              {totalEquity.toFixed(1)}% Total Equity Available
+              <del>{totalEquity.toFixed(1)}% Total Equity Available</del> <AmendmentMark n={1} />
             </div>
+            <Amendments items={[AMENDMENT_TEXT.noDividends]} />
           </section>
 
           {/* Overview Stats */}
@@ -187,7 +189,7 @@ export default function TasksPage() {
                     </div>
                     <div className="detail">
                       <Star size={16} />
-                      <span>{task.equityPercent}% equity share</span>
+                      <span><del>{task.equityPercent}% equity share</del> <AmendmentMark n={1} /></span>
                     </div>
                   </div>
                   
@@ -225,7 +227,7 @@ export default function TasksPage() {
                           <h4>{task.title}</h4>
                           <div className="task-rewards">
                             <span className="tokens">{task.tokens.toLocaleString()} $BID</span>
-                            <span className="equity">{task.equity}% equity</span>
+                            <span className="equity"><del>{task.equity}% equity</del> <AmendmentMark n={1} /></span>
                           </div>
                         </div>
                         <button className="claim-btn">Claim</button>
@@ -264,7 +266,7 @@ export default function TasksPage() {
               <div className="step">
                 <div className="step-number">5</div>
                 <h3>Earn Rewards</h3>
-                <p>Once merged, receive $BID tokens and equity allocation automatically</p>
+                <p>Once merged, receive $BID tokens <del>and equity allocation automatically</del> <AmendmentMark n={1} /></p>
               </div>
             </div>
           </section>

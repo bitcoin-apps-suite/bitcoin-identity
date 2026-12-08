@@ -4,6 +4,7 @@ import React from 'react';
 import { useMaxWidth, useSidebarCollapsed } from '@/lib/hooks/clientState';
 import './TokenPage.css';
 import Footer from '../../components/Footer';
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 const TokenPage: React.FC = () => {
   const devSidebarCollapsed = useSidebarCollapsed();
@@ -13,6 +14,7 @@ const TokenPage: React.FC = () => {
     <div className="App">
       <div className={`token-page ${!isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${!isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
       <div className="token-container">
+        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
         {/* Hero Section */}
         <section className="token-hero">
           <h1><span style={{color: '#ffffff'}}>The</span> <span style={{color: '#3b82f6'}}>Bitcoin Identity</span> <span style={{color: '#ffffff'}}>Token</span></h1>
@@ -63,11 +65,11 @@ const TokenPage: React.FC = () => {
                 who contribute meaningful code that gets merged into production
               </li>
               <li>
-                <strong>Identity Services:</strong> The Bitcoin Identity Corporation LTD intends to distribute 
-                dividends to token holders from identity verification and premium service revenues
+                <del><strong>Identity Services:</strong> The Bitcoin Identity Corporation LTD intends to distribute 
+                dividends to token holders from identity verification and premium service revenues</del> <AmendmentMark n={1} />
               </li>
               <li>
-                <strong>Contribution = Ownership:</strong> Build value, receive tokens, share in success
+                <del><strong>Contribution = Ownership:</strong> Build value, receive tokens, share in success</del> <AmendmentMark n={1} />
               </li>
               <li>
                 <strong>Transparent Allocation:</strong> All token grants are recorded on-chain via Bitcoin
@@ -91,8 +93,8 @@ const TokenPage: React.FC = () => {
                 capital raising. $BID tokens are rewards for contribution, not investment instruments
               </li>
               <li>
-                <strong>Future Equity:</strong> The Bitcoin Identity Corporation LTD may incorporate and offer 
-                regulated equity shares separately from the token system
+                <del><strong>Future Equity:</strong> The Bitcoin Identity Corporation LTD may incorporate and offer 
+                regulated equity shares separately from the token system</del> <AmendmentMark n={2} />
               </li>
             </ul>
           </div>
@@ -159,7 +161,7 @@ const TokenPage: React.FC = () => {
                   <span className="arrow">→</span>
                 </div>
                 <div className="flow-item">
-                  <span>Dividends to $BID holders</span>
+                  <del><span>Dividends to $BID holders</span></del> <AmendmentMark n={1} />
                   <span className="arrow">→</span>
                 </div>
                 <div className="flow-item">
@@ -245,19 +247,19 @@ const TokenPage: React.FC = () => {
           <h2>Legal & Regulatory Notice</h2>
           <div className="legal-content">
             <p>
-              <strong>Revenue Sharing Model:</strong> The $BID token is designed to enable revenue 
+              <del><strong>Revenue Sharing Model:</strong> The $BID token is designed to enable revenue 
               sharing with contributors through dividend distributions. Token holders may receive dividends 
-              based on platform revenues from identity services and verification fees.
+              based on platform revenues from identity services and verification fees.</del> <AmendmentMark n={1} />
             </p>
             <p>
-              <strong>Trading & Liquidity:</strong> The $BID token is intended to be freely tradable 
+              <del><strong>Trading & Liquidity:</strong> The $BID token is intended to be freely tradable 
               on the Bitcoin Identity Exchange and associated platforms. We encourage an active secondary 
-              market to provide liquidity and price discovery for contributors&apos; work.
+              market to provide liquidity and price discovery for contributors&apos; work.</del> <AmendmentMark n={3} />
             </p>
             <p>
-              <strong>$BIDSHARE Fundraising:</strong> The Bitcoin Identity Corporation LTD intends to issue $BIDSHARE 
+              <del><strong>$BIDSHARE Fundraising:</strong> The Bitcoin Identity Corporation LTD intends to issue $BIDSHARE 
               tokens as a fundraising mechanism. These tokens will represent participation in the platform&apos;s 
-              success and may be offered through appropriate channels.
+              success and may be offered through appropriate channels.</del> <AmendmentMark n={2} />
             </p>
             <p>
               By participating in the token ecosystem, you acknowledge that token allocation is discretionary, 
